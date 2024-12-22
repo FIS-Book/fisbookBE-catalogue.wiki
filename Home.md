@@ -3,7 +3,7 @@
 ## Descripción del Microservicio
 El Microservicio de Catálogo de Libros gestiona y proporciona información detallada sobre los libros disponibles en la plataforma Fisbook. Su función principal es almacenar, consultar y ofrecer datos sobre cada libro, asegurando que otros microservicios y el frontend puedan acceder a esta información de manera eficiente.
 
-## Principales Funciones:
+## Principales Funciones
 * **Gestión de Libros:** Añadir, actualizar y eliminar registros de libros.
 * **Consulta de Información:** Proporcionar datos detallados de cada libro, como título, autor, género, fecha de publicación y más.
 * **Interacción con Otros Microservicios:** Facilita la integración con otros servicios como Listas de Lectura, Reseñas y Usuarios, proporcionando los datos necesarios para su correcto funcionamiento.
