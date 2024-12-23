@@ -49,7 +49,7 @@ Respuesta:
 
 * **Libros con filtro opcional**: Endpoint para buscar libros con filtros opcionales. Puede filtrar por título, autor, año de publicación, categoría, idioma y tipo destacado.
 ```
-GET /api/v1/books/
+GET /api/v1/books?author=bebi
 
 Parámetros : title, author, publicationYear, category, language, featuredType
 
@@ -303,6 +303,195 @@ Respuesta:
 
 # Endpoints para usuarios con rol de administrador
 * **Crear libro**: Endpoint para añadir un nuevo libro al catálogo.
+```
+POST /api/v1/books
+
+Body : 
+{
+    "isbn": 9788408114512,
+    "title": "¡Buenos días, princesa!",
+    "author": "Blue Jeans",
+    "publicationYear": "2016",
+    "description": "Han pasado algo más de dos años en la vida de los chicos que forman “el club de los incomprendidos”. Sin embargo, hasta el momento, su amistad ha podido con todo y con todos. Raúl, se ha convertido en un atractivo joven y en un líder nato; Valeria, derrocha simpatía por donde pisa, aunque no ha vencido del todo a su timidez; Eli, es la que más se ha transformado de todos y se los lleva de calle; María, vigila y sueña tras sus gafas de pasta de color azul; Bruno, no consigue olvidar lo que siente y en lo más profundo de su corazón espera ser correspondido; y Ester, es la nuera que toda madre querría tener aunque no es tan inocente como todos piensan.",
+    "language": "es",
+    "totalPages": 544,
+    "categories": [
+        "Romance",
+        "Contemporary fiction "
+    ],
+    "featuredType": "bestSeller"
+}
+
+Respuesta:
+{
+    "message": "Book created successfully",
+    "book": {
+        "isbn": "9788408114512",
+        "title": "¡Buenos días, princesa!",
+        "author": "Blue Jeans",
+        "publicationYear": 2016,
+        "description": "Han pasado algo más de dos años en la vida de los chicos que forman “el club de los incomprendidos”. Sin embargo, hasta el momento, su amistad ha podido con todo y con todos. Raúl, se ha convertido en un atractivo joven y en un líder nato; Valeria, derrocha simpatía por donde pisa, aunque no ha vencido del todo a su timidez; Eli, es la que más se ha transformado de todos y se los lleva de calle; María, vigila y sueña tras sus gafas de pasta de color azul; Bruno, no consigue olvidar lo que siente y en lo más profundo de su corazón espera ser correspondido; y Ester, es la nuera que toda madre querría tener aunque no es tan inocente como todos piensan.",
+        "language": "es",
+        "totalPages": 544,
+        "categories": [
+            "Romance",
+            "Contemporary fiction "
+        ],
+        "featuredType": "bestSeller",
+        "downloadCount": 0,
+        "totalRating": 0,
+        "totalReviews": 0,
+        "inReadingLists": 0,
+        "coverImage": "https://covers.openlibrary.org/b/isbn/9788408114512-L.jpg"
+    }
+}
+```
+## _Errores comunes_
+```
+400
+{
+    "error": "Validation failed. Check the provided data.",
+    "details": {
+        "isbn": {
+            "name": "ValidatorError",
+            "message": "Invalid ISBN format. Must be ISBN-10 or ISBN-13.",
+            "properties": {
+                "message": "Invalid ISBN format. Must be ISBN-10 or ISBN-13.",
+                "type": "regexp",
+                "regexp": {},
+                "path": "isbn",
+                "value": "978840811451"
+            },
+            "kind": "regexp",
+            "path": "isbn",
+            "value": "978840811451"
+        }
+    }
+}
+```
+```
+409
+{
+    "error": "Duplicate ISBN: a book with this ISBN already exists."
+}
+```
+```
+500 
+{
+    "error": "Unexpected server error occurred."
+}
+```
 
 * **Borrar libro**: Endpoint para eliminar un libro del catálogo.
+```
+DELETE /api/v1/books/{isbn}
+
+Parámetros : ISBN
+
+Respuesta:
+{
+    "message": "Book deleted successfully"
+}
+```
+## _Errores comunes_
+```
+400
+{
+    "error": "Invalid ISBN format. Must be ISBN-10 or ISBN-13."
+}
+```
+```
+404
+{
+    "error": "Book not found for deletion."
+}
+```
+```
+500 
+{
+    "error": "Unexpected server error occurred."
+}
+```
+
+
 * **Actualizar libro**: Endpoint para actualizar los datos de un libro por ISBN.
+```
+PUT /api/v1/books/{isbn}
+
+Parámetros : ISBN
+
+Body : 
+
+{
+    "isbn": 9788408114512,
+    "title": "¡Buenos días, princesa!",
+    "author": "Blue Jeans",
+    "publicationYear": "2016",
+    "description": "Han pasado algo más de dos años en la vida de los chicos que forman “el club de los incomprendidos”. Sin embargo, hasta el momento, su amistad ha podido con todo y con todos. Raúl, se ha convertido en un atractivo joven y en un líder nato; Valeria, derrocha simpatía por donde pisa, aunque no ha vencido del todo a su timidez; Eli, es la que más se ha transformado de todos y se los lleva de calle; María, vigila y sueña tras sus gafas de pasta de color azul; Bruno, no consigue olvidar lo que siente y en lo más profundo de su corazón espera ser correspondido; y Ester, es la nuera que toda madre querría tener aunque no es tan inocente como todos piensan.",
+    "language": "es",
+    "totalPages": 594,
+    "categories": [
+        "Romance"
+    ],
+    "featuredType": "none"
+}
+
+Respuesta:
+{
+    "message": "Book updated successfully",
+    "book": {
+        "isbn": "9788408114512",
+        "title": "¡Buenos días, princesa!",
+        "author": "Blue Jeans",
+        "publicationYear": 2016,
+        "description": "Han pasado algo más de dos años en la vida de los chicos que forman “el club de los incomprendidos”. Sin embargo, hasta el momento, su amistad ha podido con todo y con todos. Raúl, se ha convertido en un atractivo joven y en un líder nato; Valeria, derrocha simpatía por donde pisa, aunque no ha vencido del todo a su timidez; Eli, es la que más se ha transformado de todos y se los lleva de calle; María, vigila y sueña tras sus gafas de pasta de color azul; Bruno, no consigue olvidar lo que siente y en lo más profundo de su corazón espera ser correspondido; y Ester, es la nuera que toda madre querría tener aunque no es tan inocente como todos piensan.",
+        "language": "es",
+        "totalPages": 594,
+        "categories": [
+            "Romance"
+        ],
+        "featuredType": "none",
+        "downloadCount": 0,
+        "totalRating": 0,
+        "totalReviews": 0,
+        "inReadingLists": 0,
+        "coverImage": "https://covers.openlibrary.org/b/isbn/9788408114512-L.jpg"
+    }
+}
+
+## _Errores comunes_
+```
+400
+{
+    "error": "Validation failed. Check the provided data.",
+    "details": {
+        "isbn": {
+            "name": "ValidatorError",
+            "message": "Invalid ISBN format. Must be ISBN-10 or ISBN-13.",
+            "properties": {
+                "message": "Invalid ISBN format. Must be ISBN-10 or ISBN-13.",
+                "type": "regexp",
+                "regexp": {},
+                "path": "isbn",
+                "fullPath": "isbn",
+                "value": "97884081513"
+            },
+            "kind": "regexp",
+            "path": "isbn",
+            "value": "97884081513"
+        }
+    }
+}
+```
+```
+404
+{
+    "error": "Book not found for updating."
+}
+```
+```
+500 
+{
+    "error": "Unexpected server error occurred."
+}
+```
