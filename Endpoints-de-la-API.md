@@ -1,16 +1,16 @@
 # Tabla de Contenidos
 1. [Endpoints para la Gestión de Libros](#endpoints-para-la-gestión-de-libros-en-la-biblioteca)
-   - [Libro por ISBN](#libro-por-isbn)
-   - [Libros con Filtros Opcionales](#libros-con-filtro-opcional)
-   - [Libros Destacados](#libros-destacados)
-   - [Libros Recientes](#libros-recientes)
-   - [Estadísticas](#estadísticas)
-   - [Actualizar Total de Descargas](#actualizar-total-de-descargas)
-   - [Actualizar Total de Listas de Lectura](#actualizar-total-de-listas-de-lecturas)
-2. [Endpoints para Usuarios Administradores](#endpoints-para-usuarios-con-rol-de-administrador)
-   - [Crear Libro](#crear-libro)
-   - [Actualizar Libro](#actualizar-libro)
-   - [Borrar Libro](#borrar-libro)
+   - [Libro por ISBN](##libro-por-isbn)
+   - [Libros con Filtros Opcionales](##libros-con-filtro-opcional)
+   - [Libros Destacados](##libros-destacados)
+   - [Libros Recientes](##libros-recientes)
+   - [Estadísticas](##estadísticas)
+   - [Actualizar Total de Descargas](##actualizar-total-de-descargas)
+   - [Actualizar Total de Listas de Lectura](##actualizar-total-de-listas-de-lecturas)
+2. [Endpoints para Usuarios Administradores](##endpoints-para-usuarios-con-rol-de-administrador)
+   - [Crear Libro](##crear-libro)
+   - [Actualizar Libro](##actualizar-libro)
+   - [Borrar Libro](##borrar-libro)
 
 # Endpoints para la gestión de libros en la biblioteca
 ## **Libro por ISBN**: Endpoint para buscar un libro por su ISBN.
