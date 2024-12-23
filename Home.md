@@ -9,4 +9,4 @@ El Microservicio de Catálogo de Libros gestiona y proporciona información deta
 * **Interacción con Otros Microservicios:** Facilita la integración con otros servicios como Listas de Lectura, Reseñas y Usuarios, proporcionando los datos necesarios para su correcto funcionamiento.
 
 ## ¿Por qué es importante?
-Este microservicio es fundamental para la correcta operación de la plataforma Fisbook, ya que ofrece la base de datos con la que interactúan otros componentes clave del sistema. Al proporcionar acceso centralizado y actualizado a los datos de los libros, asegura una experiencia de usuario fluida y coherente en toda la plataforma.
+Este microservicio es fundamental para la correcta operación de la plataforma FISBook, ya que ofrece la base de datos con la que interactúan otros componentes clave del sistema. Al proporcionar acceso centralizado y actualizado a los datos de los libros, asegura una experiencia de usuario fluida y coherente en toda la plataforma.
