@@ -2,7 +2,7 @@ A continuación, se muestra una guía sobre cómo instalar, configurar y ejecuta
 
 # Requisitos previos
 * Express - Node.js 
-* Base de Datos MongoDB
+* Base de Datos MongoDB Atlas
 * Docker
 
 # Pasos para empezar
