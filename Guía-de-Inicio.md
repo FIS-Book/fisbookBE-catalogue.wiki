@@ -1,4 +1,4 @@
-A continuación, se muestra cómo instalar, configurar y ejecutar el **microservicio de Catálogo de Libros**.
+A continuación, se muestra una guía sobre cómo instalar, configurar y ejecutar el **microservicio de Catálogo de Libros**.
 
 # Requisitos previos
 * Express - Node.js 
