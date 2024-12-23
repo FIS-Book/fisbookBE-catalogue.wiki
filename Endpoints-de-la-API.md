@@ -1,5 +1,5 @@
 # Endpoints para la gestión de libros en la biblioteca
-* **Libro por ISBN**: Endpoint para buscar un libro por su ISBN.
+## **Libro por ISBN**: Endpoint para buscar un libro por su ISBN.
 ```
 GET /api/v1/books/isbn/{isbn}
 
@@ -27,7 +27,7 @@ Respuesta:
 }
 ```
 
-## _Errores comunes_
+### _Errores comunes_
 ```
 400 
 {
@@ -47,7 +47,7 @@ Respuesta:
 }
 ```
 
-* **Libros con filtro opcional**: Endpoint para buscar libros con filtros opcionales. Puede filtrar por título, autor, año de publicación, categoría, idioma y tipo destacado.
+## **Libros con filtro opcional**: Endpoint para buscar libros con filtros opcionales. Puede filtrar por título, autor, año de publicación, categoría, idioma y tipo destacado.
 ```
 GET /api/v1/books?author=bebi
 
@@ -74,7 +74,7 @@ Respuesta:
         "coverImage": "https://covers.openlibrary.org/b/isbn/9788408194453-L.jpg"
     }
 ```
-## _Errores comunes_
+### _Errores comunes_
 ```
 400 
 {
@@ -94,7 +94,7 @@ Respuesta:
 }
 ```
 
-* **Libros destacados**: Endpoint para obtener todos los libros destacados cuyo tipo no sea «ninguno».
+## **Libros destacados**: Endpoint para obtener todos los libros destacados cuyo tipo no sea «ninguno».
 ```
 GET /api/v1/books/featured
 
@@ -118,7 +118,7 @@ Respuesta:
         "coverImage": "https://covers.openlibrary.org/b/isbn/9788408227120-L.jpg"
 }
 ```
-## _Errores comunes_
+### _Errores comunes_
 ```
 400 
 {
@@ -132,7 +132,7 @@ Respuesta:
 }
 ```
 
-* **Libros recientes**: Endpoint para obtener los 10 libros más recientes, ordenados por año de publicación en orden descendente.
+## **Libros recientes**: Endpoint para obtener los 10 libros más recientes, ordenados por año de publicación en orden descendente.
 ```
 GET /api/v1/books/latest
 
@@ -157,7 +157,7 @@ Respuesta:
         "coverImage": "https://covers.openlibrary.org/b/isbn/9788491293552-L.jpg"
 }
 ```
-## _Errores comunes_
+### _Errores comunes_
 ```
 404 
 {
@@ -171,7 +171,7 @@ Respuesta:
 }
 ```
 
-* **Estadísticas**: Endpoint para obtener estadísticas sobre la colección de libros, incluido el total de libros, el número de autores, el género más popular y el autor más prolífico.
+## **Estadísticas**: Endpoint para obtener estadísticas sobre la colección de libros, incluido el total de libros, el número de autores, el género más popular y el autor más prolífico.
 ```
 GET /api/v1/books/stats
 
@@ -187,7 +187,7 @@ Respuesta:
 }
 
 ```
-## _Errores comunes_
+### _Errores comunes_
 ```
 500 
 {
@@ -195,7 +195,7 @@ Respuesta:
 }
 ```
 
-* **Actualizar total de descargas**: Endpoint para actualizar el recuento de descargas de un libro específico identificado por su ISBN.
+## **Actualizar total de descargas**: Endpoint para actualizar el recuento de descargas de un libro específico identificado por su ISBN.
 ```
 PATCH /api/v1/books/{isbn}/downloads
 
@@ -228,7 +228,7 @@ Respuesta:
     }
 }
 ```
-## _Errores comunes_
+### _Errores comunes_
 ```
 400
 {
@@ -248,7 +248,7 @@ Respuesta:
 }
 ```
 
-* **Actualizar total de listas de lecturas**: Endpoint para actualizar el recuento total de listas de lectura de un libro específico identificado por su ISBN.
+## **Actualizar total de listas de lecturas**: Endpoint para actualizar el recuento total de listas de lectura de un libro específico identificado por su ISBN.
 ```
 PATCH /api/v1/books/{isbn}/readingLists
 
@@ -281,7 +281,7 @@ Respuesta:
     }
 }
 ```
-## _Errores comunes_
+### _Errores comunes_
 ```
 400
 {
@@ -302,7 +302,7 @@ Respuesta:
 ```
 
 # Endpoints para usuarios con rol de administrador
-* **Crear libro**: Endpoint para añadir un nuevo libro al catálogo.
+## **Crear libro**: Endpoint para añadir un nuevo libro al catálogo.
 ```
 POST /api/v1/books
 
@@ -346,7 +346,7 @@ Respuesta:
     }
 }
 ```
-## _Errores comunes_
+### _Errores comunes_
 ```
 400
 {
@@ -382,7 +382,7 @@ Respuesta:
 }
 ```
 
-* **Borrar libro**: Endpoint para eliminar un libro del catálogo.
+## **Borrar libro**: Endpoint para eliminar un libro del catálogo.
 ```
 DELETE /api/v1/books/{isbn}
 
@@ -393,7 +393,7 @@ Respuesta:
     "message": "Book deleted successfully"
 }
 ```
-## _Errores comunes_
+### _Errores comunes_
 ```
 400
 {
@@ -414,7 +414,7 @@ Respuesta:
 ```
 
 
-* **Actualizar libro**: Endpoint para actualizar los datos de un libro por ISBN.
+## **Actualizar libro**: Endpoint para actualizar los datos de un libro por ISBN.
 ```
 PUT /api/v1/books/{isbn}
 
@@ -458,8 +458,9 @@ Respuesta:
         "coverImage": "https://covers.openlibrary.org/b/isbn/9788408114512-L.jpg"
     }
 }
+```
 
-## _Errores comunes_
+### _Errores comunes_
 ```
 400
 {
