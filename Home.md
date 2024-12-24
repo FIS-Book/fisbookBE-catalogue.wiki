@@ -24,11 +24,11 @@ _Funcionalidades:_
 * CRUD de listas de lectura y reseñas.
 
 _Información Gestionada:_
-* Datos personales: Nombre y apellidos, email, contraseña.
-* Plan de precios:
+* **Datos personales:** Nombre y apellidos, email, contraseña.
+* **Plan de precios:**
   * Tipo de plan (Activo/No activo).
   * Tipo de usuario.
-* Actividad del usuario:
+* **Actividad del usuario:**
   * Listas de lectura creadas.
   * Listas seguidas de otros usuarios.
   * Número de libros descargados.
@@ -42,7 +42,7 @@ _Funcionalidades:_
 * **Interacción con Otros Microservicios:** Facilita la integración con otros servicios como Listas de Lectura, Reseñas y Usuarios, proporcionando los datos necesarios para su correcto funcionamiento.
 
 _Información Gestionada:_
-* Datos del libro:
+* **Datos del libro:**
   * ISBN.
   * Título.
   * Autor.
@@ -52,12 +52,12 @@ _Información Gestionada:_
   * Categorías.
   * Tipo destacado del libro, como 'bestSeller', 'awardWinner' o 'none'.
 
-* Interacciones:
+* **Interacciones:**
   * Número de descargas.
   * Total de reseñas y puntuación promedio.
   * Número de listas de lectura en las que aparece.
 
-* Formatos disponibles: PDF, EPUB, audio.
+* **Formatos disponibles:** PDF, EPUB, audio.
 
 Nuestro equipo se ha asegurado de que este microservicio sea robusto y eficiente, permitiendo un acceso rápido a la información clave de cada libro, y optimizando la experiencia para los usuarios finales.
 
@@ -72,13 +72,13 @@ _Funcionalidades:_
 * Descarga de todos los libros incluidos en una lista.
 
 _Información Gestionada:_
-* Datos de la lista:
+* **Datos de la lista:**
   * Título y descripción.
   * Tags asociados.
   * Número de libros en la lista.
   * Número de descargas.
 
-* Interacciones:
+* **Interacciones:**
   * Usuario creador.
   * Puntuación (me gusta/no me gusta).
   * Número de seguidores.
@@ -92,16 +92,16 @@ _Funcionalidades:_
 * Responder a comentarios de otros usuarios.
 
 _Información Gestionada:_
-* Detalles de la reseña:
+* **Detalles de la reseña:**
   * Identificadores: bookID, userID, reviewID.
   * Puntuación (me gusta/no me gusta).
   * Comentario.
 
-* Interacciones:
- * Usuario que comenta.
- * Título y descripción de la reseña.
- * Puntuación.
- * Número de “me gusta”/“no me gusta”.
+* **Interacciones:**
+  * Usuario que comenta.
+  * Título y descripción de la reseña.
+  * Puntuación.
+  * Número de “me gusta”/“no me gusta”.
 
 ### **5. Microservicio de Lectura y Descarga**
 Gestión de la lectura y descarga de libros y listas de lectura completas.
@@ -111,7 +111,7 @@ _Funcionalidades:_
 * Descarga masiva de libros desde una lista de lectura.
 
 _Información Gestionada:_
-* Metadata:
+* **Metadata:**
   * Información sobre quién ha leído.
   * Fecha y tiempo de lectura.
   * Detalles del libro leído.
