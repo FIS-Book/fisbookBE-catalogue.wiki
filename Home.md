@@ -3,7 +3,7 @@
 ## Descripción de la Aplicación
 Esta aplicación permite la gestión integral de una biblioteca digital, ofreciendo a los usuarios una experiencia completa para la lectura, descarga y organización de libros electrónicos. Las principales funcionalidades incluyen:
 * **Gestión de libros**: Información detallada, descarga y lectura en múltiples formatos.
-* **Reseñas y calificaciones**: Los usuarios pueden escribir opiniones y dar puntuaciones a libros y a listas de lectura.
+* **Reseñas y calificaciones**: Los usuarios pueden escribir opiniones y dar puntuaciones a libros y/o listas de lectura.
 * **Listas de lectura**: Creación, seguimiento y descarga de listas temáticas personalizadas.
 
 El sistema está basado en una arquitectura de microservicios, lo que asegura escalabilidad, modularidad y una separación clara de responsabilidades.
