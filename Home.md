@@ -11,7 +11,7 @@ El sistema está basado en una arquitectura de microservicios, lo que asegura es
 ## Descomposición en Microservicios
 A continuación, se detalla la estructura del sistema en microservicios y las funcionalidades asociadas a cada uno:
 
-**1. Microservicio de Usuarios**
+### **1. Microservicio de Usuarios**
 Gestión de los datos personales y la interacción del usuario con la biblioteca digital.
 
 Funcionalidades:
@@ -33,7 +33,7 @@ Información Gestionada:
  * Listas seguidas de otros usuarios.
  * Número de libros descargados.
 
-**2. Microservicio de Catálogo de Libros**
+### **2. Microservicio de Catálogo de Libros** (Implementado por la pareja)
 Este microservicio es responsabilidad de nuestro equipo y se encarga de gestionar y proporcionar información detallada sobre los libros disponibles en la plataforma FISBook. Su función principal es almacenar, consultar y ofrecer datos sobre cada libro, asegurando que otros microservicios y el frontend puedan acceder a esta información de manera eficiente.
 
 Funcionalidades:
@@ -50,20 +50,68 @@ Información Gestionada:
  * Idioma.
  * Número de páginas.
  * Categorías.
- * 
+ * Tipo destacado del libro, como 'bestSeller', 'awardWinner' o 'none'.
 
-Interacciones:
-Número de descargas.
-Total de reseñas y puntuación promedio.
-Número de listas de lectura en las que aparece.
-Formatos disponibles: PDF, EPUB, audio.
+* Interacciones:
+ * Número de descargas.
+ * Total de reseñas y puntuación promedio.
+ * Número de listas de lectura en las que aparece.
+
+* Formatos disponibles: PDF, EPUB, audio.
+
 Nuestro equipo se ha asegurado de que este microservicio sea robusto y eficiente, permitiendo un acceso rápido a la información clave de cada libro, y optimizando la experiencia para los usuarios finales.
 
-
-## Descripción del Microservicio
-El Microservicio de Catálogo de Libros
-## Principales Funciones
-
-
 ## ¿Por qué es importante?
-Este microservicio es fundamental para la correcta operación de la plataforma FISBook, ya que ofrece la base de datos con la que interactúan otros componentes clave del sistema. Al proporcionar acceso centralizado y actualizado a los datos de los libros, asegura una experiencia de usuario fluida y coherente en toda la plataforma.
+Este microservicio es fundamental para la correcta operación de la plataforma FISBook, ya que organiza y muestra la información clave de todos los libros disponibles en la biblioteca. Sus funcionalidades están optimizadas para facilitar búsquedas, visualizaciones y acceso rápido a datos relevantes.
+
+### **Microservicio de Listas de Lectura**
+Gestión y organización de listas temáticas creadas por usuarios.
+
+Funcionalidades:
+* Creación, edición y eliminación de listas de lectura.
+* Descarga de todos los libros incluidos en una lista.
+
+Información Gestionada:
+* Datos de la lista:
+ * Título y descripción.
+ * Tags asociados.
+ * Número de libros en la lista.
+ * Número de descargas.
+
+Interacciones:
+* Usuario creador.
+* Puntuación (me gusta/no me gusta).
+* Número de seguidores.
+
+### **Microservicio de Reseñas**
+Gestión de opiniones, puntuaciones y comentarios relacionados con libros y listas de lectura.
+
+Funcionalidades:
+* Escribir, editar y eliminar reseñas (CRUD).
+* Puntuar listas de lectura o libros.
+* Responder a comentarios de otros usuarios.
+
+Información Gestionada:
+* Detalles de la reseña:
+ * Identificadores: bookID, userID, reviewID.
+ * Puntuación (me gusta/no me gusta).
+ * Comentario.
+
+Interacciones:
+* Usuario que comenta.
+* Título y descripción de la reseña.
+* Puntuación.
+* Número de “me gusta”/“no me gusta”.
+
+### **Microservicio de Lectura y Descarga**
+Gestión de la lectura y descarga de libros y listas de lectura completas.
+
+Funcionalidades:
+* Lectura o descarga directa desde la página de detalles de un libro.
+* Descarga masiva de libros desde una lista de lectura.
+
+Información Gestionada:
+* Metadata:
+ * Información sobre quién ha leído.
+ * Fecha y tiempo de lectura.
+ * Detalles del libro leído.
