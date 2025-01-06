@@ -1,5 +1,3 @@
-# ¡Bienvenido a la wiki de fisbookBE-catalogue!
-
 ## Descripción de la Aplicación
 Esta aplicación permite la gestión integral de una biblioteca digital, ofreciendo a los usuarios una experiencia completa para la lectura, descarga y organización de libros electrónicos. Las principales funcionalidades incluyen:
 * **Gestión de libros**: Información detallada, descarga y lectura en múltiples formatos.
